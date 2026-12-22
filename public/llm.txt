@@ -1,0 +1,38 @@
+# AmandeAl
+
+> Aman ke saath, sahi deal ke saath.
+
+AmandeAl is an affiliate deals website that helps shoppers compare deals from Amazon, eBay and Alibaba in one place.
+
+Name meaning:
+- Am means Amazon
+- e means eBay
+- Al means Alibaba
+
+## Main page
+- Home and deals: https://amandeal.web.app/
+
+## What visitors can do
+- Browse Amazon, eBay and Alibaba deals
+- Search products
+- Filter by store and category
+- Sort by price, discount and rating
+- Save deals in a wishlist
+- Open a product to see price, old price, rating, reviews, condition and description
+- Click View Deal to buy safely on the original store
+
+## Product categories
+- Health
+- Home
+- Kitchen
+- Electronics
+- Travel
+
+## Affiliate disclosure
+If a visitor buys through links on AmandeAl, Amazon, eBay or Alibaba may pay AmandeAl a small commission. The visitor price stays the same.
+
+## Important note
+Prices, shipping, seller rating and final availability should always be checked on the original store before buying.
+
+## Sitemap
+- https://amandeal.web.app/sitemap.xml
