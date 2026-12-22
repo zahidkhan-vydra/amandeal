@@ -24,16 +24,16 @@ import {
 } from "./adminAuth";
 
 const seedProducts = [
-  { id:"massage-gun", title:"Deep Tissue Massage Gun with 6 Heads", source:"Amazon", category:"Health", price:39.99, oldPrice:79.99, rating:4.8, reviews:12480, image:"/images/product1.webp", affiliateUrl:"https://www.amazon.com/s?k=massage+gun", description:"Quiet motor, strong hits, and heads for back, legs, and shoulders.", condition:"New" },
-  { id:"sunset-lamp", title:"Sunset Projection Lamp for Bedroom Photos", source:"Alibaba", category:"Home", price:9.99, oldPrice:24.99, rating:4.6, reviews:3210, image:"/images/product2.webp", affiliateUrl:"https://www.alibaba.com/trade/search?SearchText=sunset+projection+lamp", description:"Warm sunset light for room photos, videos, and a calm corner.", condition:"New" },
-  { id:"veg-slicer", title:"Electric Vegetable Slicer for Fast Kitchen Prep", source:"Alibaba", category:"Kitchen", price:18.49, oldPrice:39.99, rating:4.5, reviews:1980, image:"/images/product3.webp", affiliateUrl:"https://www.alibaba.com/trade/search?SearchText=electric+vegetable+slicer", description:"Slice potato, carrot, and cucumber in seconds with less hand work.", condition:"New" },
-  { id:"mini-projector", title:"Mini Home Projector for Movie Nights", source:"Amazon", category:"Electronics", price:69.99, oldPrice:129.99, rating:4.7, reviews:8640, image:"/images/product4.webp", affiliateUrl:"https://www.amazon.com/s?k=mini+projector", description:"Small projector for bedroom movies, matches, and family nights.", condition:"New" },
-  { id:"air-fryer", title:"Digital Air Fryer for Crispy Fries at Home", source:"Amazon", category:"Kitchen", price:79.99, oldPrice:139.99, rating:4.8, reviews:22150, image:"/images/product5.webp", affiliateUrl:"https://www.amazon.com/s?k=digital+air+fryer", description:"Crispy food with less oil and easy touch controls.", condition:"New" },
-  { id:"earbuds-ebay", title:"Wireless Earbuds with Charging Case, Refurbished", source:"eBay", category:"Electronics", price:24.99, oldPrice:59.99, rating:4.6, reviews:5420, image:"/images/product6.webp", affiliateUrl:"https://www.ebay.com/sch/i.html?_nkw=wireless+earbuds+refurbished", description:"Clean sound and pocket case. Check seller rating and condition before buying.", condition:"Refurbished" },
-  { id:"robot-vacuum", title:"Robot Vacuum for Daily Floor Cleaning", source:"Alibaba", category:"Home", price:129.99, oldPrice:249.99, rating:4.5, reviews:2760, image:"/images/product7.webp", affiliateUrl:"https://www.alibaba.com/trade/search?SearchText=robot+vacuum", description:"Let the robot clean daily dust while you rest.", condition:"New" },
-  { id:"smart-watch-ebay", title:"Smart Watch with Fitness Tracking, Open Box", source:"eBay", category:"Electronics", price:34.99, oldPrice:79.99, rating:4.7, reviews:6890, image:"/images/product8.webp", affiliateUrl:"https://www.ebay.com/sch/i.html?_nkw=smart+watch+open+box", description:"Steps, heart rate, calls, and bright screen. Open box deal, check photos first.", condition:"Open Box" },
-  { id:"backpack", title:"Anti Theft Laptop Backpack for Daily Travel", source:"Amazon", category:"Travel", price:29.99, oldPrice:54.99, rating:4.8, reviews:15320, image:"/images/product9.webp", affiliateUrl:"https://www.amazon.com/s?k=anti+theft+laptop+backpack", description:"Safe zip, laptop space, and strong daily carry design.", condition:"New" },
-  { id:"portable-blender", title:"Portable Blender Bottle for Fresh Juice Anywhere", source:"Alibaba", category:"Kitchen", price:14.99, oldPrice:34.99, rating:4.6, reviews:4310, image:"/images/product10.webp", affiliateUrl:"https://www.alibaba.com/trade/search?SearchText=portable+blender+bottle", description:"Fresh juice at home, office, or gym in one small bottle.", condition:"New" },
+  { id:"massage-gun", title:"Deep Tissue Massage Gun with 6 Heads", source:"Amazon", category:"Health", price:39.99, oldPrice:79.99, rating:4.8, reviews:12480, image:"images/product1.webp", affiliateUrl:"https://www.amazon.com/s?k=massage+gun", description:"Quiet motor, strong hits, and heads for back, legs, and shoulders.", condition:"New" },
+  { id:"sunset-lamp", title:"Sunset Projection Lamp for Bedroom Photos", source:"Alibaba", category:"Home", price:9.99, oldPrice:24.99, rating:4.6, reviews:3210, image:"images/product2.webp", affiliateUrl:"https://www.alibaba.com/trade/search?SearchText=sunset+projection+lamp", description:"Warm sunset light for room photos, videos, and a calm corner.", condition:"New" },
+  { id:"veg-slicer", title:"Electric Vegetable Slicer for Fast Kitchen Prep", source:"Alibaba", category:"Kitchen", price:18.49, oldPrice:39.99, rating:4.5, reviews:1980, image:"images/product3.webp", affiliateUrl:"https://www.alibaba.com/trade/search?SearchText=electric+vegetable+slicer", description:"Slice potato, carrot, and cucumber in seconds with less hand work.", condition:"New" },
+  { id:"mini-projector", title:"Mini Home Projector for Movie Nights", source:"Amazon", category:"Electronics", price:69.99, oldPrice:129.99, rating:4.7, reviews:8640, image:"images/product4.webp", affiliateUrl:"https://www.amazon.com/s?k=mini+projector", description:"Small projector for bedroom movies, matches, and family nights.", condition:"New" },
+  { id:"air-fryer", title:"Digital Air Fryer for Crispy Fries at Home", source:"Amazon", category:"Kitchen", price:79.99, oldPrice:139.99, rating:4.8, reviews:22150, image:"images/product5.webp", affiliateUrl:"https://www.amazon.com/s?k=digital+air+fryer", description:"Crispy food with less oil and easy touch controls.", condition:"New" },
+  { id:"earbuds-ebay", title:"Wireless Earbuds with Charging Case, Refurbished", source:"eBay", category:"Electronics", price:24.99, oldPrice:59.99, rating:4.6, reviews:5420, image:"images/product6.webp", affiliateUrl:"https://www.ebay.com/sch/i.html?_nkw=wireless+earbuds+refurbished", description:"Clean sound and pocket case. Check seller rating and condition before buying.", condition:"Refurbished" },
+  { id:"robot-vacuum", title:"Robot Vacuum for Daily Floor Cleaning", source:"Alibaba", category:"Home", price:129.99, oldPrice:249.99, rating:4.5, reviews:2760, image:"images/product7.webp", affiliateUrl:"https://www.alibaba.com/trade/search?SearchText=robot+vacuum", description:"Let the robot clean daily dust while you rest.", condition:"New" },
+  { id:"smart-watch-ebay", title:"Smart Watch with Fitness Tracking, Open Box", source:"eBay", category:"Electronics", price:34.99, oldPrice:79.99, rating:4.7, reviews:6890, image:"images/product8.webp", affiliateUrl:"https://www.ebay.com/sch/i.html?_nkw=smart+watch+open+box", description:"Steps, heart rate, calls, and bright screen. Open box deal, check photos first.", condition:"Open Box" },
+  { id:"backpack", title:"Anti Theft Laptop Backpack for Daily Travel", source:"Amazon", category:"Travel", price:29.99, oldPrice:54.99, rating:4.8, reviews:15320, image:"images/product9.webp", affiliateUrl:"https://www.amazon.com/s?k=anti+theft+laptop+backpack", description:"Safe zip, laptop space, and strong daily carry design.", condition:"New" },
+  { id:"portable-blender", title:"Portable Blender Bottle for Fresh Juice Anywhere", source:"Alibaba", category:"Kitchen", price:14.99, oldPrice:34.99, rating:4.6, reviews:4310, image:"images/product10.webp", affiliateUrl:"https://www.alibaba.com/trade/search?SearchText=portable+blender+bottle", description:"Fresh juice at home, office, or gym in one small bottle.", condition:"New" },
 ];
 
 const socialPlatforms = [
@@ -183,7 +183,7 @@ function AdminPanel({ products, setProducts, socialLinks, setSocialLinks, showTo
   const [pinExists, setPinExists] = useState(null);
   const [unlocked, setUnlocked] = useState(isPinUnlocked());
   const [error, setError] = useState("");
-  const [form, setForm] = useState({ title:"", source:"Amazon", category:"Home", price:"", oldPrice:"", rating:"4.5", reviews:"0", image:"/images/product1.webp", affiliateUrl:"", description:"", condition:"New" });
+  const [form, setForm] = useState({ title:"", source:"Amazon", category:"Home", price:"", oldPrice:"", rating:"4.5", reviews:"0", image:"images/product1.webp", affiliateUrl:"", description:"", condition:"New" });
   const [editingId, setEditingId] = useState(null);
   const [socialForm, setSocialForm] = useState(socialLinks || {});
   const [newsletter, setNewsletter] = useState([]);
@@ -262,11 +262,12 @@ function AdminPanel({ products, setProducts, socialLinks, setSocialLinks, showTo
     const text = String(value || "").trim();
     if (!text) return "";
     if (text.startsWith("http")) return text;
-    return window.location.origin + (text.startsWith("/") ? text : "/" + text);
+    const basePath = window.location.pathname.endsWith("/") ? window.location.pathname : window.location.pathname + "/";
+    return window.location.origin + basePath + text.replace(/^\//, "");
   }
 
   function productPayload(product) {
-    const productUrl = window.location.origin + "/?product=" + encodeURIComponent(product.id);
+    const productUrl = window.location.origin + window.location.pathname + "?product=" + encodeURIComponent(product.id);
     const off = discount(product);
     const categoryTag = String(product.category || "Shopping").replace(/[^a-z0-9]/gi, "");
     const caption = [
@@ -349,7 +350,7 @@ function AdminPanel({ products, setProducts, socialLinks, setSocialLinks, showTo
     const sample = products[0] || {
       id:"test-product", title:"AmandeAl Test Deal", source:"Amazon", category:"Home",
       price:19.99, oldPrice:39.99, rating:4.8, reviews:1200,
-      image:"/images/product1.webp", affiliateUrl:window.location.origin,
+      image:"images/product1.webp", affiliateUrl:window.location.origin,
       description:"Test product from AmandeAl Admin.", condition:"New",
     };
     await sendToZapier(sample, { force:true });
@@ -377,7 +378,7 @@ function AdminPanel({ products, setProducts, socialLinks, setSocialLinks, showTo
         showToast(sentToZapier ? "Product added and sent to Zapier" : "Product added");
       }
       setEditingId(null);
-      setForm({ title:"", source:"Amazon", category:"Home", price:"", oldPrice:"", rating:"4.5", reviews:"0", image:"/images/product1.webp", affiliateUrl:"", description:"", condition:"New" });
+      setForm({ title:"", source:"Amazon", category:"Home", price:"", oldPrice:"", rating:"4.5", reviews:"0", image:"images/product1.webp", affiliateUrl:"", description:"", condition:"New" });
     } catch (err) { setError(err.message); }
   }
 
