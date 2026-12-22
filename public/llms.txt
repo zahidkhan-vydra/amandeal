@@ -10,7 +10,7 @@ Name meaning:
 - Al means Alibaba
 
 ## Main page
-- Home and deals: https://amandeal.web.app/
+- Home and deals: https://zahidkhan-vydra.github.io/amandeal/
 
 ## What visitors can do
 - Browse Amazon, eBay and Alibaba deals
@@ -35,4 +35,4 @@ If a visitor buys through links on AmandeAl, Amazon, eBay or Alibaba may pay Ama
 Prices, shipping, seller rating and final availability should always be checked on the original store before buying.
 
 ## Sitemap
-- https://amandeal.web.app/sitemap.xml
+- https://zahidkhan-vydra.github.io/amandeal/sitemap.xml
