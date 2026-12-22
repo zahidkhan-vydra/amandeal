@@ -59,11 +59,28 @@ Webhook URL kisi ko mat bhejo.
 - public/favicon.svg browser tab wala chota icon hai.
 
 Website live hone ke baad:
-1. Google Search Console me site add karo aur sitemap submit karo: https://amandeal.web.app/sitemap.xml
+1. Google Search Console me site add karo aur sitemap submit karo: https://zahidkhan-vydra.github.io/amandeal/sitemap.xml
 2. Bing Webmaster Tools me site add karo aur wohi sitemap submit karo.
 3. Bing verification ke liye HTML meta tag wala tareeqa choose karo.
 4. Bing jo msvalidate.01 code de, woh secret nahi hota. Woh code index.html me PASTE_BING_CODE_HERE ki jagah lagana hai.
 5. Agar apna domain lagao to sitemap, robots, llms, canonical aur Open Graph URL me amandeal.web.app ki jagah apna domain likhna hoga.
+
+
+## GitHub Pages blank page fix
+Website ka asal link: https://zahidkhan-vydra.github.io/amandeal/
+Blank page is liye aaya tha ke GitHub kachi source file dikha raha tha.
+Ab .github/workflows/pages.yml website ko khud build karke live karega.
+
+Steps:
+1. Is zip ko extract karo.
+2. GitHub repo amandeal me Add file > Upload files se andar ki saari files upload karo. Zip upload mat karo.
+3. Commit changes dabao.
+4. Repo Settings > Pages me Source: GitHub Actions choose karo.
+5. Actions tab me green tick ka wait karo, 2 se 3 minute.
+6. Phir https://zahidkhan-vydra.github.io/amandeal/ kholo.
+
+Sitemap link Google aur Bing ke liye:
+https://zahidkhan-vydra.github.io/amandeal/sitemap.xml
 
 ## Warning
 Admin password aur PIN kabhi code me mat likho. Mujhe bhi mat bhejo.
